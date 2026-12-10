@@ -21,9 +21,6 @@ jobs:
       image-name: liquibase-runner
       version: ${{ github.ref_name }}
       platforms: linux/amd64,linux/arm64
-      require-package-proxy: true
     permissions:
       contents: read
       packages: write
-    secrets:
-      PACKAGES_PROXY_TOKEN: ${{ secrets.PACKAGES_PROXY_TOKEN }}
