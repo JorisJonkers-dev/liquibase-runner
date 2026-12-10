@@ -16,7 +16,7 @@ permissions: {}
 jobs:
   publish-image:
     if: startsWith(github.ref, 'refs/tags/v')
-    uses: JorisJonkers-dev/github-workflows/.github/workflows/container-publish.yml@44af6285162c11ae9e9ed0cba70ad1507886b347 # v0.51.2
+    uses: JorisJonkers-dev/github-workflows/.github/workflows/container-publish.yml@56598a9e4b6f2f184570c56f0b324e8ec2a4cd80 # v0.52.0
     with:
       image-name: liquibase-runner
       version: ${{ github.ref_name }}
