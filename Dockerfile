@@ -22,7 +22,7 @@ RUN --mount=type=cache,target=/go/pkg/mod \
 
 # squawk lints each changeset's SQL for long locks and lost data (`runner ci lint`). Its static
 # binary for the target architecture, pinned by checksum: a new version is a new pair of checksums.
-FROM --platform=$BUILDPLATFORM alpine:3.24 AS squawk
+FROM --platform=$BUILDPLATFORM alpine:3.25 AS squawk
 ARG TARGETARCH
 ARG SQUAWK_VERSION=2.66.0
 ARG SQUAWK_SHA256_AMD64=e403ec140fbd15d653763ed0e271a76ae512ad6f523f1b3168f134fdfe92c1dd
@@ -38,7 +38,7 @@ RUN case "$TARGETARCH" in \
 
 # The JDBC driver for the estate's databases, fetched from Maven Central. Liquibase 5 ships no
 # driver. It is pinned by checksum: a new version is a new checksum, set together.
-FROM --platform=$BUILDPLATFORM alpine:3.24 AS jdbc
+FROM --platform=$BUILDPLATFORM alpine:3.25 AS jdbc
 ARG POSTGRESQL_JDBC_VERSION=42.7.13
 ARG POSTGRESQL_JDBC_SHA256=6e0e4cc2d8cae902084f8a2b18728b073a6fd9d1f87c9d8bff8f298c18185b93
 RUN apk add --no-cache curl
