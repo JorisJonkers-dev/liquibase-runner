@@ -47,7 +47,7 @@ RUN set -eu; \
     curl -fsSL --retry 3 -o /postgresql.jar "https://repo1.maven.org/maven2/${path}"; \
     echo "${POSTGRESQL_JDBC_SHA256}  /postgresql.jar" | sha256sum -c -
 
-FROM liquibase/liquibase:5.0.4@sha256:060f96efff4811ccf03957ff3160f21ea04139b89940640f8ad54a065cdc6906
+FROM liquibase/liquibase:5.0.5@sha256:215960c6d9530618ebd13d89fdd350df624b99c6f553d91a8ca4656baea2df1f
 COPY --from=jdbc --chown=liquibase:liquibase /postgresql.jar /liquibase/lib/postgresql.jar
 COPY --from=build /out/runner /usr/local/bin/runner
 COPY --from=squawk /squawk /usr/local/bin/squawk
