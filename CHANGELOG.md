@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.2.3](https://github.com/JorisJonkers-dev/liquibase-runner/compare/v0.2.2...v0.2.3) (2027-01-01)
+
+
+### Bug Fixes
+
+* **ci:** cancel superseded runs and skip label events ([#42](https://github.com/JorisJonkers-dev/liquibase-runner/issues/42)) ([3ef217b](https://github.com/JorisJonkers-dev/liquibase-runner/commit/3ef217b5204356ff9782b32533d25da3f029b660))
+* **deps:** update minor and patch dependencies ([#46](https://github.com/JorisJonkers-dev/liquibase-runner/issues/46)) ([6f1a561](https://github.com/JorisJonkers-dev/liquibase-runner/commit/6f1a5613cd65137aa2ca2d2d33519e4bd6010af4))
+* **deps:** update module github.com/jackc/pgx/v5 to v5.14.0 ([#70](https://github.com/JorisJonkers-dev/liquibase-runner/issues/70)) ([416e8f3](https://github.com/JorisJonkers-dev/liquibase-runner/commit/416e8f3d83fa88ec4e72f62ecdb8e1d809c292bf))
+
 ## [0.2.2](https://github.com/JorisJonkers-dev/liquibase-runner/compare/v0.2.1...v0.2.2) (2026-11-12)
 
 
